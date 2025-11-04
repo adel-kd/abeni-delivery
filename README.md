@@ -67,9 +67,14 @@ npm install
 3. Create a `.env` file in the backend directory:
 ```env
 PORT=5000
-MONGODB_URI=mongodb://localhost:27017/abeni-delivery
-JWT_SECRET=your-super-secret-jwt-key-here
 NODE_ENV=development
+
+MONGODB_URI=mongodb+srv://abenidb:naelabenidbpass@cluster0.6r2khjk.mongodb.net/?appName=Cluster0
+
+# JWT Configuration
+JWT_SECRET=abeni-delivery-super-secret-key
+
+
 ```
 
 4. Start the backend server:
